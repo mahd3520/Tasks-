@@ -1,0 +1,6 @@
+{
+  "name": "Task Priority",
+  "description": "A visually polished task manager to edit tasks, organize them by priority, and schedule due-date reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

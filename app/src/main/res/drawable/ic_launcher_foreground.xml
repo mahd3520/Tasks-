@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Checklist Card Base -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M 36,30 h 36 a 8,8 0 0 1 8,8 v 36 a 8,8 0 0 1 -8,8 h -36 a 8,8 0 0 1 -8,-8 v -36 a 8,8 0 0 1 8,-8 z" />
+        
+    <!-- Priority Status Colored Accents inside card (representing Priority) -->
+    <!-- High Priority Line (Orange/Red) -->
+    <path
+        android:fillColor="#F97316"
+        android:pathData="M 42,38 h 24 v 4 h -24 z" />
+
+    <!-- Medium Priority Line (Yellow/Amber) -->
+    <path
+        android:fillColor="#EAB308"
+        android:pathData="M 42,46 h 16 v 4 h -16 z" />
+
+    <!-- Checklist Double-Tick / Verified Badge -->
+    <path
+        android:strokeColor="#10B981"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 44,60 L 50,66 L 64,52" />
+</vector>
